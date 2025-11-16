@@ -1,0 +1,38 @@
+.rdp-root {
+  --rdp-accent-color: black;
+  --rdp-accent-background-color: black;
+  --rdp-weekday-padding: 2px;
+  --rdp-day-height: 2px;
+  --rdp--text-size: 2px;
+}
+@media (min-width: 480px) {
+  .rdp-root {
+    --rdp-weekday-padding: 10px;
+    --rdp-day-height: 32px;
+  }
+}
+@media (min-width: 640px) {
+  .rdp-root {
+    --rdp-weekday-padding: 25px;
+    --rdp-day-height: 36px;
+  }
+}
+@media (min-width: 768px) {
+  .rdp-root {
+    --rdp-weekday-padding: 20px;
+    --rdp-day-height: 40px;
+  }
+}
+@media (min-width: 1024px) {
+  .rdp-root {
+    --rdp-weekday-padding: 25px;
+    --rdp-day-height: 42px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .rdp-root {
+    --rdp-weekday-padding: 18px;
+    --rdp-day-height: 40px;
+  }
+}
