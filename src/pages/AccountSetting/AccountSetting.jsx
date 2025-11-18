@@ -661,7 +661,7 @@ export default function AccountSetting() {
                           }
                           value={firstName}
                           onChange={validateFirstName}
-                          rightIcon={Pencil}
+                          disabled
                         />
                         <p
                           id="errFirstName"
@@ -674,7 +674,7 @@ export default function AccountSetting() {
                           label="Middle Name"
                           value={middleName}
                           onChange={validateMiddleName}
-                          rightIcon={Pencil}
+                          disabled
                         />
                         <p
                           id="errMiddleName"
@@ -690,7 +690,7 @@ export default function AccountSetting() {
                           }
                           value={lastName}
                           onChange={validateLastName}
-                          rightIcon={Pencil}
+                          disabled
                         />
 
                         <p
@@ -713,6 +713,7 @@ export default function AccountSetting() {
                               className="accent-[#0A8CD2]"
                               onChange={validateGender}
                               checked={gender === "male"}
+                              disabled
                             />
                             <span>Male</span>
                           </label>
@@ -724,6 +725,7 @@ export default function AccountSetting() {
                               className="accent-[#0A8CD2]"
                               onChange={validateGender}
                               checked={gender === "female"}
+                              disabled
                             />
                             <span>Female</span>
                           </label>
@@ -735,6 +737,7 @@ export default function AccountSetting() {
                               className="accent-[#0A8CD2]"
                               onChange={validateGender}
                               checked={gender === "Prefer not to say"}
+                              disabled
                             />
                             <span>Prefer not to say</span>
                           </label>
@@ -770,6 +773,7 @@ export default function AccountSetting() {
                             placeholder="Select date"
                             onChange={validateBirthday}
                             value={birthday}
+                            disabled
                           />
                         </div>
                         <p

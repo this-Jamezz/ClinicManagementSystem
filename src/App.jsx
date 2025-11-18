@@ -41,14 +41,14 @@ function AppContent() {
   }
   return (
     <>
-      {showFooterAndNavigationRoutes && <NavigationBar />}
+      {showFooterAndNavigationRoutes && <NavigationBar currentUser={user} />}
       <Routes>
         {/*Accessible Anywhere */}
         <Route path="/AboutUs" element={<AboutUs />} />
         {!user ? (
           <>
             {/*PUBLIC ROUTES */}
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<Home currentUser={user} />} />
             <Route path="/login" element={<Login />} />
             <Route path="/signup" element={<SignUp />} />
             <Route path="/forgotpassword" element={<ForgotPassword />} />
@@ -58,7 +58,7 @@ function AppContent() {
           <>
             {/*PRIVATE ROUTES */}
 
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<Home currentUser={user} />} />
             <Route path="/Booking" element={<Booking />} />
             <Route path="/AccountSetting" element={<AccountSetting />} />
             <Route

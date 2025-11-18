@@ -33,7 +33,7 @@ function Feature({ title, desc, icon }) {
   );
 }
 
-function Home() {
+function Home({ currentUser }) {
   return (
     <>
       <div className=" mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
@@ -68,7 +68,7 @@ function Home() {
                 <NavLink
                   className="mt-6 inline-flex items-center gap-2 rounded-2xl px-5 py-2.5 font-medium text-white  bg-[#0A4C6F] hover:bg-[#083a55] cursor-pointer"
                   type="button"
-                  to="/booking"
+                  to={currentUser ? "/Booking" : "/login"}
                 >
                   {<img src={book} className="h-4 w-4"></img>}
                   Book Now
@@ -136,7 +136,7 @@ function Home() {
         </div>
       </div>
 
-      <BelowSections />
+      <BelowSections currentUser={currentUser} />
     </>
   );
 }

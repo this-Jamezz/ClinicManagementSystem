@@ -4,7 +4,7 @@ import oncology from "../../assets/logo/oncology.png";
 import ophthalmology from "../../assets/logo/ophthalmology.png";
 import handCare from "../../assets/logo/handCare.png";
 import { NavLink } from "react-router";
-function BelowSections() {
+function BelowSections({ currentUser }) {
   return (
     <>
       <div className="mx-auto max-w-6xl p-4  sm:p-6">
@@ -160,7 +160,7 @@ function BelowSections() {
 
                   <div className="mt-6">
                     <NavLink
-                      to="/booking"
+                      to={currentUser ? "/Booking" : "/login"}
                       className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-sky-700 text-white font-semibold shadow hover:bg-sky-800 cursor-pointer"
                     >
                       <span>Book Your First Appointment Today</span>

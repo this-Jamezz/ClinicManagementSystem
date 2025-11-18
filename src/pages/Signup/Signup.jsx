@@ -69,7 +69,7 @@ export default function SignUp() {
         const userData = {
           fullName: {
             firstName: firstName,
-            middleName: "",
+            middleName: middleName,
             lastName: lastName,
           },
           gender: gender,

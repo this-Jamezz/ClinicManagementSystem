@@ -134,7 +134,7 @@ function NavigationBar() {
             </li>
             <li>
               <NavLink
-                to={"/Booking"}
+                to={currentUser ? "/Booking" : "/login"}
                 className={({ isActive }) =>
                   `px-5 py-2 text-base text-nowrap lg:text-xl rounded-full ${
                     isActive

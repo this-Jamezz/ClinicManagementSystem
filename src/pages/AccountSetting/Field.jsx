@@ -5,6 +5,7 @@ function Field({
   placeholder,
   rightIcon: RightIcon,
   type = "text",
+  disabled = false,
 }) {
   return (
     <div className="space-y-2">
@@ -15,9 +16,10 @@ function Field({
           value={value}
           onChange={onChange}
           placeholder={placeholder}
+          disabled={disabled}
           className="w-full rounded-xl border border-gray-300 bg-white px-4 py-3 pr-12 text-gray-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-200"
         />
-        {RightIcon && (
+        {RightIcon && !disabled && (
           <button
             type="button"
             className="absolute right-2 top-1/2 -translate-y-1/2 rounded-lg p-2 text-gray-500"
