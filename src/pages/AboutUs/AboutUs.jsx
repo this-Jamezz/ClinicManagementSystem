@@ -27,7 +27,7 @@ export default function AboutUs() {
                 ClinicMate aims to make healthcare simple, reliable, and within
                 reach. Our platform lets Filipinos book online appointments with
                 ease, ensuring convenience, efficiency, and helping them live
-                healthier, more confident lives.
+                healthier, more confident lives. 
               </p>
             </div>
             <img
